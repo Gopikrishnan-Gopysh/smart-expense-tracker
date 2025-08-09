@@ -1,0 +1,96 @@
+{
+  "month": "2025-08",
+  "total_spent": 1979.64,
+  "total_transactions": 30,
+  "average_transaction": 65.988,
+  "category_breakdown": {
+    "Food & Dining": 1214.6999999999998,
+    "Transportation": 75.0,
+    "Shopping": 539.9399999999999,
+    "Business": 150.0
+  },
+  "top_categories": [
+    [
+      "Food & Dining",
+      1214.6999999999998
+    ],
+    [
+      "Shopping",
+      539.9399999999999
+    ],
+    [
+      "Business",
+      150.0
+    ],
+    [
+      "Transportation",
+      75.0
+    ]
+  ],
+  "budget_status": {
+    "Food & Dining": {
+      "limit": 500.0,
+      "spent": 1214.7,
+      "remaining": -714.7,
+      "percentage": 242.94000000000003,
+      "status": "critical"
+    },
+    "Transportation": {
+      "limit": 300.0,
+      "spent": 75.0,
+      "remaining": 225.0,
+      "percentage": 25.0,
+      "status": "good"
+    },
+    "Shopping": {
+      "limit": 400.0,
+      "spent": 539.9399999999999,
+      "remaining": -139.93999999999994,
+      "percentage": 134.98499999999999,
+      "status": "critical"
+    },
+    "Utilities": {
+      "limit": 200.0,
+      "spent": 0,
+      "remaining": 200.0,
+      "percentage": 0.0,
+      "status": "good"
+    },
+    "Entertainment": {
+      "limit": 150.0,
+      "spent": 0,
+      "remaining": 150.0,
+      "percentage": 0.0,
+      "status": "good"
+    },
+    "Healthcare": {
+      "limit": 200.0,
+      "spent": 0,
+      "remaining": 200.0,
+      "percentage": 0.0,
+      "status": "good"
+    },
+    "Business": {
+      "limit": 300.0,
+      "spent": 150.0,
+      "remaining": 150.0,
+      "percentage": 50.0,
+      "status": "good"
+    }
+  },
+  "alerts": [
+    {
+      "category": "Food & Dining",
+      "message": "Food & Dining: $1214.70 of $500.00 (242.9%)",
+      "severity": "critical",
+      "remaining": -714.7
+    },
+    {
+      "category": "Shopping",
+      "message": "Shopping: $539.94 of $400.00 (135.0%)",
+      "severity": "critical",
+      "remaining": -139.93999999999994
+    }
+  ],
+  "generated_at": "2025-08-03T17:40:57.755536"
+}

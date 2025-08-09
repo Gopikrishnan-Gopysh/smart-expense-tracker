@@ -1,0 +1,13 @@
+# Smart Expense Tracker - Python Dependencies
+# No external dependencies required - uses only Python standard library
+
+# Optional: If you want to add web scraping capabilities later
+# requests>=2.25.0
+# beautifulsoup4>=4.9.0
+
+# Optional: If you want to add email processing later  
+# imapclient>=2.1.0
+
+# Optional: If you want to add data visualization
+# matplotlib>=3.3.0
+# pandas>=1.2.0

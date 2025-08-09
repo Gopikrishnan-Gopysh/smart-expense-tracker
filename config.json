@@ -1,0 +1,57 @@
+{
+  "app_name": "Smart Expense Tracker",
+  "version": "1.0.0",
+  "database": {
+    "filename": "expenses.db",
+    "backup_enabled": true,
+    "backup_frequency_days": 7
+  },
+  "categorization": {
+    "auto_categorize": true,
+    "confidence_threshold": 0.6,
+    "default_category": "uncategorized"
+  },
+  "budget": {
+    "monthly_budgets": {
+      "Food & Dining": 500,
+      "Transportation": 300,
+      "Shopping": 400,
+      "Utilities": 200,
+      "Entertainment": 150,
+      "Healthcare": 200,
+      "Business": 300
+    },
+    "alert_thresholds": {
+      "warning_percentage": 75,
+      "critical_percentage": 90
+    }
+  },
+  "notifications": {
+    "email_enabled": false,
+    "slack_enabled": false,
+    "daily_budget_check": true,
+    "monthly_report_auto_send": false
+  },
+  "email_settings": {
+    "smtp_server": "smtp.gmail.com",
+    "smtp_port": 587,
+    "sender_email": "",
+    "sender_password": "",
+    "recipient_email": ""
+  },
+  "slack_settings": {
+    "webhook_url": "",
+    "channel": "#expenses",
+    "username": "ExpenseBot"
+  },
+  "export": {
+    "auto_export_reports": true,
+    "export_format": "json",
+    "export_directory": "./reports"
+  },
+  "receipt_scanning": {
+    "email_keywords": ["receipt", "invoice", "purchase", "payment"],
+    "amount_patterns": ["\\$\\d+\\.?\\d*", "Total:?\\s*\\$?\\d+\\.?\\d*"],
+    "date_patterns": ["\\d{4}-\\d{2}-\\d{2}", "\\d{1,2}/\\d{1,2}/\\d{4}"]
+  }
+}
